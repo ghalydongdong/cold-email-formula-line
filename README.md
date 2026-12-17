@@ -1,8 +1,8 @@
 # Cold Email Formula Line
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde.svg)](https://make.fun/competitions/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
-[![rank](https://make.fun/badge/ghalydongdong/cold-email-formula-line/rank.svg)](https://make.fun/competitions/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
-[![reward](https://make.fun/badge/ghalydongdong/cold-email-formula-line/reward.svg)](https://make.fun/competitions/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
+[![rank](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/ghalydongdong/cold-email-formula-line/rank.svg)](https://make.fun/competitions/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
+[![reward](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/ghalydongdong/cold-email-formula-line/reward.svg)](https://make.fun/competitions/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 
 A hiring signal is the trigger, because growth usually exposes a bottleneck worth naming.
 The subject line stays short and personal so it reads like a note, not a blast.
